@@ -1,0 +1,461 @@
+{
+  "panel": {
+    "rows": 240,
+    "companies": 80,
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "dup_keys": 0,
+    "companies_not3": 0
+  },
+  "missing": {
+    "total_assets": 1,
+    "current_assets": 3,
+    "current_liabilities": 5,
+    "interest_expense": 5,
+    "revenue_prev": 7
+  },
+  "imbalance": {
+    "overall_pos": 63,
+    "overall_n": 240,
+    "pos_rate": 0.2625,
+    "by_year": {
+      "2023.0": 0.2625,
+      "2024.0": 0.2625,
+      "2025.0": 0.2625
+    }
+  },
+  "missing_rate_note": "缺失集中于总资产/流动资产/流动负债/利息费用/上年营收，均非0填补，用训练期中位数+缺失标记",
+  "handcalc": [
+    {
+      "company_id": "E001",
+      "year": 2023,
+      "indicator": "资产负债率",
+      "formula": "总负债/总资产",
+      "numerator": 823740840.43,
+      "denominator": 1088022313.86,
+      "result": 0.757099,
+      "result_pct": 75.71
+    },
+    {
+      "company_id": "E001",
+      "year": 2023,
+      "indicator": "流动比率",
+      "formula": "流动资产/流动负债",
+      "numerator": 359454158.93,
+      "denominator": 518003247.01,
+      "result": 0.693923,
+      "result_pct": 69.39
+    },
+    {
+      "company_id": "E001",
+      "year": 2023,
+      "indicator": "销售净利率",
+      "formula": "净利润/营业收入",
+      "numerator": 54750681.48,
+      "denominator": 687626133.02,
+      "result": 0.079623,
+      "result_pct": 7.96
+    },
+    {
+      "company_id": "E001",
+      "year": 2023,
+      "indicator": "ROA",
+      "formula": "净利润/总资产",
+      "numerator": 54750681.48,
+      "denominator": 1088022313.86,
+      "result": 0.050321,
+      "result_pct": 5.03
+    },
+    {
+      "company_id": "E001",
+      "year": 2023,
+      "indicator": "总资产周转率",
+      "formula": "营业收入/总资产",
+      "numerator": 687626133.02,
+      "denominator": 1088022313.86,
+      "result": 0.631996,
+      "result_pct": 63.2
+    },
+    {
+      "company_id": "E001",
+      "year": 2023,
+      "indicator": "应收账款周转率",
+      "formula": "营业收入/应收账款",
+      "numerator": 687626133.02,
+      "denominator": 70675133.15,
+      "result": 9.729393,
+      "result_pct": 972.94
+    },
+    {
+      "company_id": "E002",
+      "year": 2023,
+      "indicator": "资产负债率",
+      "formula": "总负债/总资产",
+      "numerator": 2855660325.38,
+      "denominator": 4158539748.37,
+      "result": 0.686698,
+      "result_pct": 68.67
+    },
+    {
+      "company_id": "E002",
+      "year": 2023,
+      "indicator": "流动比率",
+      "formula": "流动资产/流动负债",
+      "numerator": 1352805292.4,
+      "denominator": 1855922790.01,
+      "result": 0.728912,
+      "result_pct": 72.89
+    },
+    {
+      "company_id": "E002",
+      "year": 2023,
+      "indicator": "销售净利率",
+      "formula": "净利润/营业收入",
+      "numerator": 248433031.13,
+      "denominator": 2941348019.66,
+      "result": 0.084462,
+      "result_pct": 8.45
+    },
+    {
+      "company_id": "E002",
+      "year": 2023,
+      "indicator": "ROA",
+      "formula": "净利润/总资产",
+      "numerator": 248433031.13,
+      "denominator": 4158539748.37,
+      "result": 0.05974,
+      "result_pct": 5.97
+    },
+    {
+      "company_id": "E002",
+      "year": 2023,
+      "indicator": "总资产周转率",
+      "formula": "营业收入/总资产",
+      "numerator": 2941348019.66,
+      "denominator": 4158539748.37,
+      "result": 0.707303,
+      "result_pct": 70.73
+    },
+    {
+      "company_id": "E002",
+      "year": 2023,
+      "indicator": "应收账款周转率",
+      "formula": "营业收入/应收账款",
+      "numerator": 2941348019.66,
+      "denominator": 373552358.27,
+      "result": 7.873991,
+      "result_pct": 787.4
+    },
+    {
+      "company_id": "E006",
+      "year": 2023,
+      "indicator": "资产负债率",
+      "formula": "总负债/总资产",
+      "numerator": 11703994641.09,
+      "denominator": 42419739423.62,
+      "result": 0.275909,
+      "result_pct": 27.59
+    },
+    {
+      "company_id": "E006",
+      "year": 2023,
+      "indicator": "流动比率",
+      "formula": "流动资产/流动负债",
+      "numerator": 16328728429.89,
+      "denominator": 10113525195.32,
+      "result": 1.614544,
+      "result_pct": 161.45
+    },
+    {
+      "company_id": "E006",
+      "year": 2023,
+      "indicator": "销售净利率",
+      "formula": "净利润/营业收入",
+      "numerator": 7284764285.69,
+      "denominator": 39426344031.26,
+      "result": 0.184769,
+      "result_pct": 18.48
+    },
+    {
+      "company_id": "E006",
+      "year": 2023,
+      "indicator": "ROA",
+      "formula": "净利润/总资产",
+      "numerator": 7284764285.69,
+      "denominator": 42419739423.62,
+      "result": 0.171731,
+      "result_pct": 17.17
+    },
+    {
+      "company_id": "E006",
+      "year": 2023,
+      "indicator": "总资产周转率",
+      "formula": "营业收入/总资产",
+      "numerator": 39426344031.26,
+      "denominator": 42419739423.62,
+      "result": 0.929434,
+      "result_pct": 92.94
+    },
+    {
+      "company_id": "E006",
+      "year": 2023,
+      "indicator": "应收账款周转率",
+      "formula": "营业收入/应收账款",
+      "numerator": 39426344031.26,
+      "denominator": 4697679123.14,
+      "result": 8.392728,
+      "result_pct": 839.27
+    }
+  ],
+  "leakage": [
+    {
+      "field": "revenue/ total_assets/ total_liabilities 等三大报表项目",
+      "time": "第t年年报披露",
+      "available": "是",
+      "decision": "保留",
+      "reason": "t年度财务报表项目，随t年报在t+1年4月前披露，预测时点可得"
+    },
+    {
+      "field": "revenue_prev / net_profit_prev",
+      "time": "t-1年历史比较数（已验证155条精确等于t-1年值）",
+      "available": "是",
+      "decision": "保留",
+      "reason": "作为t年报比较列同批披露，属历史信息，非预测时点后信息"
+    },
+    {
+      "field": "audit_opinion",
+      "time": "审计意见为ST法定触发条件（非标即警示）",
+      "available": "否",
+      "decision": "剔除",
+      "reason": "标准无保留以外的意见是风险警示的直接触发条件，与标签构成近因/标签衍生；针对t+1警示的审计结论要到t+2年才出具，预测时点不可得"
+    },
+    {
+      "field": "pledge_ratio",
+      "time": "控股股东质押比例为动态时点快照",
+      "available": "否",
+      "decision": "剔除",
+      "reason": "风险警示前后大股东质押比例骤升，该字段为警示发生时点的同步状态快照，在t年报披露的预测时点无法确定获知，属事件同步信息"
+    },
+    {
+      "field": "risk_label",
+      "time": "下一年度风险警示",
+      "available": "否",
+      "decision": "剔除",
+      "reason": "标签本身及其衍生变量严禁作为特征"
+    }
+  ],
+  "feature_count": 19,
+  "models": {
+    "logistic": {
+      "threshold": 0.1017,
+      "AUC": 0.8305,
+      "Precision": 0.4545,
+      "Recall": 0.9524,
+      "F1": 0.6154,
+      "TP": 20,
+      "FP": 24,
+      "FN": 1,
+      "TN": 35
+    },
+    "logistic_thr05": {
+      "threshold": 0.5,
+      "AUC": 0.8305,
+      "Precision": 0.5,
+      "Recall": 0.4762,
+      "F1": 0.4878,
+      "TP": 10,
+      "FP": 10,
+      "FN": 11,
+      "TN": 49
+    },
+    "randomforest": {
+      "threshold": 0.1099,
+      "AUC": 0.8031,
+      "Precision": 0.4,
+      "Recall": 0.9524,
+      "F1": 0.5634,
+      "TP": 20,
+      "FP": 30,
+      "FN": 1,
+      "TN": 29
+    },
+    "lr_auc_allfolds": 0.8813,
+    "rf_auc_allfolds": 0.8582,
+    "cost_best_threshold_lr": 0.1017,
+    "cost_min_lr": 29,
+    "cost_best_lr_detail": [
+      24,
+      1,
+      20,
+      35
+    ]
+  },
+  "threshold_cost_curve": [
+    {
+      "threshold": 0.05,
+      "FN": 1,
+      "FP": 28,
+      "cost": 33,
+      "Recall": 0.9524
+    },
+    {
+      "threshold": 0.1,
+      "FN": 1,
+      "FP": 24,
+      "cost": 29,
+      "Recall": 0.9524
+    },
+    {
+      "threshold": 0.15,
+      "FN": 3,
+      "FP": 24,
+      "cost": 39,
+      "Recall": 0.8571
+    },
+    {
+      "threshold": 0.2,
+      "FN": 5,
+      "FP": 18,
+      "cost": 43,
+      "Recall": 0.7619
+    },
+    {
+      "threshold": 0.25,
+      "FN": 6,
+      "FP": 17,
+      "cost": 47,
+      "Recall": 0.7143
+    },
+    {
+      "threshold": 0.3,
+      "FN": 6,
+      "FP": 13,
+      "cost": 43,
+      "Recall": 0.7143
+    },
+    {
+      "threshold": 0.35,
+      "FN": 8,
+      "FP": 11,
+      "cost": 51,
+      "Recall": 0.619
+    },
+    {
+      "threshold": 0.4,
+      "FN": 10,
+      "FP": 11,
+      "cost": 61,
+      "Recall": 0.5238
+    },
+    {
+      "threshold": 0.45,
+      "FN": 11,
+      "FP": 10,
+      "cost": 65,
+      "Recall": 0.4762
+    },
+    {
+      "threshold": 0.5,
+      "FN": 11,
+      "FP": 10,
+      "cost": 65,
+      "Recall": 0.4762
+    },
+    {
+      "threshold": 0.55,
+      "FN": 11,
+      "FP": 9,
+      "cost": 64,
+      "Recall": 0.4762
+    },
+    {
+      "threshold": 0.6,
+      "FN": 11,
+      "FP": 5,
+      "cost": 60,
+      "Recall": 0.4762
+    },
+    {
+      "threshold": 0.65,
+      "FN": 11,
+      "FP": 3,
+      "cost": 58,
+      "Recall": 0.4762
+    },
+    {
+      "threshold": 0.7,
+      "FN": 12,
+      "FP": 3,
+      "cost": 63,
+      "Recall": 0.4286
+    },
+    {
+      "threshold": 0.75,
+      "FN": 12,
+      "FP": 2,
+      "cost": 62,
+      "Recall": 0.4286
+    },
+    {
+      "threshold": 0.8,
+      "FN": 13,
+      "FP": 2,
+      "cost": 67,
+      "Recall": 0.381
+    },
+    {
+      "threshold": 0.85,
+      "FN": 14,
+      "FP": 2,
+      "cost": 72,
+      "Recall": 0.3333
+    },
+    {
+      "threshold": 0.9,
+      "FN": 15,
+      "FP": 2,
+      "cost": 77,
+      "Recall": 0.2857
+    },
+    {
+      "threshold": 0.95,
+      "FN": 16,
+      "FP": 1,
+      "cost": 81,
+      "Recall": 0.2381
+    }
+  ],
+  "industry_ablation": {
+    "LR_no_std": 0.8813,
+    "LR_std": 0.8858,
+    "RF_no_std": 0.8582,
+    "RF_std": 0.8931,
+    "LR_std_Recall": 0.9048
+  },
+  "top5": [
+    {
+      "feature": "debt_to_asset",
+      "importance": 0.2987
+    },
+    {
+      "feature": "quick_ratio",
+      "importance": 0.1455
+    },
+    {
+      "feature": "current_ratio",
+      "importance": 0.1029
+    },
+    {
+      "feature": "cash_ratio",
+      "importance": 0.0528
+    },
+    {
+      "feature": "rev_growth",
+      "importance": 0.0511
+    }
+  ],
+  "reconcile_all_pass": true
+}

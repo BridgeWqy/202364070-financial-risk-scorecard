@@ -1,0 +1,124 @@
+{
+  "relabel": {
+    "changed_samples": 11,
+    "original_pos": 77,
+    "new_pos": 66
+  },
+  "v1_vs_v2": {
+    "v1": {
+      "AUC": 0.8305,
+      "Precision": 0.4545,
+      "Recall": 0.9524,
+      "F1": 0.6154
+    },
+    "v2": {
+      "AUC": 0.78,
+      "Precision": 0.3158,
+      "Recall": 0.9,
+      "F1": 0.4675,
+      "TP": 18,
+      "FP": 39,
+      "FN": 2,
+      "TN": 41
+    },
+    "delta": {
+      "AUC": -0.0505,
+      "Precision": -0.1387,
+      "Recall": -0.0524,
+      "F1": -0.1479
+    }
+  },
+  "new_industry": {
+    "auc_with": 0.78,
+    "auc_without": 0.7902,
+    "n_new_test": 4,
+    "new_pos": 1,
+    "delta": 0.0102,
+    "industries_new": [
+      "交通运输",
+      "信息技术",
+      "制造业",
+      "医药生物",
+      "建筑业",
+      "房地产",
+      "批发零售",
+      "新能源"
+    ]
+  },
+  "stability": [
+    {
+      "scope": "v1全量(逻辑回归)",
+      "AUC": 0.8305,
+      "Precision": 0.4545,
+      "Recall": 0.9524,
+      "F1": 0.6154,
+      "TP": 20,
+      "FP": 24,
+      "FN": 1,
+      "TN": 35
+    },
+    {
+      "scope": "v2含新行业",
+      "AUC": 0.78,
+      "Precision": 0.3158,
+      "Recall": 0.9,
+      "F1": 0.4675,
+      "TP": 18,
+      "FP": 39,
+      "FN": 2,
+      "TN": 41
+    },
+    {
+      "scope": "v2剔除新行业",
+      "AUC": 0.7902,
+      "Precision": 0.3273,
+      "Recall": 0.9474,
+      "F1": 0.4865,
+      "TP": 18,
+      "FP": 37,
+      "FN": 1,
+      "TN": 40
+    },
+    {
+      "scope": "v2行业标准化",
+      "AUC": 0.7856,
+      "Precision": 0.3265,
+      "Recall": 0.8,
+      "F1": 0.4638,
+      "TP": 16,
+      "FP": 33,
+      "FN": 4,
+      "TN": 47
+    }
+  ],
+  "mitigation": {
+    "v1_threshold": 0.1017,
+    "v2_recalibrated_threshold": 0.0724,
+    "before_metric": {
+      "AUC": 0.78,
+      "Precision": 0.3158,
+      "Recall": 0.9,
+      "F1": 0.4675,
+      "TP": 18,
+      "FP": 39,
+      "FN": 2,
+      "TN": 41
+    },
+    "after_metric": {
+      "AUC": 0.78,
+      "Precision": 0.3125,
+      "Recall": 1.0,
+      "F1": 0.4762,
+      "TP": 20,
+      "FP": 44,
+      "FN": 0,
+      "TN": 36
+    },
+    "actions": [
+      "对新增行业单独做行业标准化后再并入",
+      "按新标签口径重算风险等级映射",
+      "重标定代价阈值以维持Recall≥0.70",
+      "新能源样本仅4家×3年，纳入适用范围需标注外推风险；小样本下建议缩小适用范围或人工复核"
+    ]
+  }
+}
